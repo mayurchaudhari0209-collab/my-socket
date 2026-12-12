@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Advanced Serverless Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Advanced Serverless Chat</h1>
+    <p class="sub">API Gateway WebSocket + Lambda + DynamoDB + CloudFormation</p>
+    <div class="row">
+      <input id="wsUrl" placeholder="wss://api-id.execute-api.ap-south-1.amazonaws.com/prod" />
+    </div>
+    <div class="row">
+      <input id="username" placeholder="Your name" value="Mayur" />
+      <input id="room" placeholder="Room" value="general" />
+      <input id="token" placeholder="Auth token" type="password" />
+      <button id="connectBtn">Connect</button>
+    </div>
+    <p id="status">Disconnected</p>
+    <ul id="messages"></ul>
+    <p id="typing"></p>
+    <div class="row">
+      <input id="message" placeholder="Type a message and press Enter" disabled />
+      <button id="sendBtn" disabled>Send</button>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

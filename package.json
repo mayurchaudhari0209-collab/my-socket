@@ -1,0 +1,11 @@
+{
+  "description": "Advanced serverless chat: API Gateway WebSocket + Lambda + DynamoDB + CloudFormation",
+  "name": "serverless-chat-advanced",
+  "private": true,
+  "scripts": {
+    "check": "node --check src/shared/chat-lib.mjs && for f in src/handlers/*.mjs frontend/app.js; do node --check \"$f\"; done",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
